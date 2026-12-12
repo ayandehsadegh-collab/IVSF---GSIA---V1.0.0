@@ -8,12 +8,12 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId 'ir.saas.androidbot'
-        minSdk 29
-        targetSdk 35
-        versionCode 4
-        versionName '0.4.0'
-    }
+    applicationId 'ir.saas.androidbot'
+    minSdk 29
+    targetSdk 35
+    versionCode 10          // ← این عدد رو گذاشتم ۱۰ (قبلاً ۳ یا ۴ بود)
+    versionName '0.4.1'
+}
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
